@@ -124,3 +124,15 @@ Compared salary patterns across:
 ---
 
 ## Project Structure
+Bangalore-Tech-Salary-Decoder/
+
+│
+├── data/
+│ └── bangalore_tech_salaries.csv
+│
+├── notebooks/
+│ └── salary_analysis.ipynb
+│
+├── README.md
+│
+└── requirements.txt
